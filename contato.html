@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Contato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="googlebot" content="noindex, nofollow">
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0a0f1a;color:#e5e7eb}
+    .wrap{max-width:800px;margin:0 auto;padding:28px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+    nav a{color:#94a3b8;margin-left:14px;text-decoration:none}
+    nav a:hover{color:#22c55e}
+    .card{background:#101827;padding:22px;margin:16px 0;border-radius:14px}
+    h1{font-size:1.6rem;margin-bottom:8px}
+    label{display:block;margin-top:10px;font-size:.9rem;color:#94a3b8}
+    input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #243244;background:#0b1220;color:#e5e7eb;margin-top:4px}
+    button{margin-top:12px;padding:14px 18px;border:none;border-radius:10px;background:#22c55e;color:#032612;font-weight:700;cursor:pointer}
+    button:hover{filter:brightness(1.1)}
+    footer{margin-top:30px;color:#94a3b8;font-size:.9rem;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div><strong>Transforma360</strong></div>
+      <nav>
+        <a href="termos.html">Termos</a>
+        <a href="privacidade-afiliados.html">Privacidade</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h1>Fale Conosco</h1>
+      <form action="mailto:01transforma360@gmail.com" method="post" enctype="text/plain">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="Nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="Email" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="Mensagem" rows="6" required></textarea>
+
+        <button type="submit">Enviar mensagem</button>
+      </form>
+      <p>Você também pode escrever diretamente para: <a href="mailto:01transforma360@gmail.com">01transforma360@gmail.com</a></p>
+    </div>
+
+    <footer>© <span id="y"></span> transforma360 — Contato.</footer>
+  </div>
+  <script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>
